@@ -1,0 +1,229 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<!-- 示例新版：4 条。 条目原文摘自联合国安理会综合制裁名单 2026-12-10T21:52:06.358Z 版（https://scsanctions.un.org/resources/xml/en/consolidated.xml），只为演示，核查请下载完整最新版 -->
+<CONSOLIDATED_LIST dateGenerated="2026-12-10T21:52:06.358Z">
+  <INDIVIDUALS>
+    <INDIVIDUAL>
+      <DATAID>690747</DATAID>
+      <VERSIONNUM>1</VERSIONNUM>
+      <FIRST_NAME>PAEK</FIRST_NAME>
+      <SECOND_NAME>CHANG-HO</SECOND_NAME>
+      <UN_LIST_TYPE>DPRK</UN_LIST_TYPE>
+      <REFERENCE_NUMBER>KPi.006</REFERENCE_NUMBER>
+      <LISTED_ON>2013-01-22</LISTED_ON>
+      <COMMENTS1>Senior official and head of the satellite control center of Korean
+Committee for Space Technology.</COMMENTS1>
+      <HAS_INTERPOL_LINK>NO</HAS_INTERPOL_LINK>
+      <INTERPOL_LINK/>
+      <DESIGNATION>
+        <VALUE>Senior official and head of the satellite control center of Korean
+Committee for Space Technology</VALUE>
+      </DESIGNATION>
+      <NATIONALITY>
+        <VALUE>Democratic People's Republic of Korea</VALUE>
+      </NATIONALITY>
+      <LIST_TYPE>
+        <VALUE>UN List</VALUE>
+      </LIST_TYPE>
+      <LAST_DAY_UPDATED>
+        <VALUE/>
+      </LAST_DAY_UPDATED>
+      <INDIVIDUAL_ALIAS>
+        <QUALITY>Good</QUALITY>
+        <ALIAS_NAME>Pak Chang-Ho</ALIAS_NAME>
+      </INDIVIDUAL_ALIAS>
+      <INDIVIDUAL_ALIAS>
+        <QUALITY>Good</QUALITY>
+        <ALIAS_NAME>Paek Ch'ang-Ho</ALIAS_NAME>
+      </INDIVIDUAL_ALIAS>
+      <INDIVIDUAL_ADDRESS>
+        <COUNTRY/>
+      </INDIVIDUAL_ADDRESS>
+      <INDIVIDUAL_DATE_OF_BIRTH>
+        <TYPE_OF_DATE>EXACT</TYPE_OF_DATE>
+        <DATE>1964-06-18</DATE>
+      </INDIVIDUAL_DATE_OF_BIRTH>
+      <INDIVIDUAL_PLACE_OF_BIRTH>
+        <CITY>Kaesong</CITY>
+        <COUNTRY>Democratic People's Republic of Korea</COUNTRY>
+      </INDIVIDUAL_PLACE_OF_BIRTH>
+      <INDIVIDUAL_DOCUMENT>
+        <TYPE_OF_DOCUMENT>Passport</TYPE_OF_DOCUMENT>
+        <NUMBER>381420754</NUMBER>
+        <DATE_OF_ISSUE>2011-12-07</DATE_OF_ISSUE>
+        <NOTE>Expires on 7 Dec. 2016</NOTE>
+      </INDIVIDUAL_DOCUMENT>
+      <SORT_KEY/>
+      <SORT_KEY_LAST_MOD/>
+    </INDIVIDUAL>
+    <INDIVIDUAL>
+      <DATAID>690745</DATAID>
+      <VERSIONNUM>1</VERSIONNUM>
+      <FIRST_NAME>KIM</FIRST_NAME>
+      <SECOND_NAME>KWANG-IL</SECOND_NAME>
+      <UN_LIST_TYPE>DPRK</UN_LIST_TYPE>
+      <REFERENCE_NUMBER>KPi.009</REFERENCE_NUMBER>
+      <LISTED_ON>2013-01-22</LISTED_ON>
+      <COMMENTS1>Kim Kwang-il is a Tanchon Commercial Bank (TCB) official. In this
+capacity, he has facilitated transactions for TCB and the Korea Mining Development
+Trading Corporation (KOMID). Tanchon was designated by the Committee in April 2009 as
+the main DPRK financial entity responsible for sales of conventional arms, ballistic
+missiles, and goods related to the assembly and manufacture of such weapons. KOMID was
+designated by the Committee in April 2009 and is the DPRK’s primary arms dealer and main
+exporter of goods and equipment related to ballistic missiles and conventional
+weapons.</COMMENTS1>
+      <HAS_INTERPOL_LINK>NO</HAS_INTERPOL_LINK>
+      <INTERPOL_LINK/>
+      <DESIGNATION>
+        <VALUE>Tanchon Commercial Bank (TCB) official</VALUE>
+      </DESIGNATION>
+      <NATIONALITY>
+        <VALUE>Democratic People's Republic of Korea</VALUE>
+      </NATIONALITY>
+      <LIST_TYPE>
+        <VALUE>UN List</VALUE>
+      </LIST_TYPE>
+      <LAST_DAY_UPDATED>
+        <VALUE/>
+      </LAST_DAY_UPDATED>
+      <INDIVIDUAL_ALIAS>
+        <QUALITY/>
+        <ALIAS_NAME/>
+      </INDIVIDUAL_ALIAS>
+      <INDIVIDUAL_ADDRESS>
+        <COUNTRY/>
+      </INDIVIDUAL_ADDRESS>
+      <INDIVIDUAL_DATE_OF_BIRTH>
+        <TYPE_OF_DATE>EXACT</TYPE_OF_DATE>
+        <DATE>1969-09-01</DATE>
+      </INDIVIDUAL_DATE_OF_BIRTH>
+      <INDIVIDUAL_PLACE_OF_BIRTH>
+        <COUNTRY/>
+      </INDIVIDUAL_PLACE_OF_BIRTH>
+      <INDIVIDUAL_DOCUMENT>
+        <TYPE_OF_DOCUMENT>Passport</TYPE_OF_DOCUMENT>
+        <NUMBER>PS381420397</NUMBER>
+        <COUNTRY_OF_ISSUE>Democratic People's Republic of Korea</COUNTRY_OF_ISSUE>
+      </INDIVIDUAL_DOCUMENT>
+      <SORT_KEY/>
+      <SORT_KEY_LAST_MOD/>
+    </INDIVIDUAL>
+    <INDIVIDUAL>
+      <DATAID>111900</DATAID>
+      <VERSIONNUM>1</VERSIONNUM>
+      <FIRST_NAME>NASHWAN</FIRST_NAME>
+      <SECOND_NAME>ABD AL-RAZZAQ</SECOND_NAME>
+      <THIRD_NAME>ABD AL-BAQI</THIRD_NAME>
+      <UN_LIST_TYPE>Al-Qaida</UN_LIST_TYPE>
+      <REFERENCE_NUMBER>QDi.012</REFERENCE_NUMBER>
+      <LISTED_ON>2001-10-06</LISTED_ON>
+      <GENDER>Male</GENDER>
+      <NAME_ORIGINAL_SCRIPT>نشوان عبد الرزاق عبد الباقي</NAME_ORIGINAL_SCRIPT>
+      <COMMENTS1>Joined Al-Qaida in 1996 and was at that time an important liaison to the Taliban in Afghanistan. Received money from Ansar al-Islam (QDe.098) in order to conduct attacks in Kirkuk and Ninveh in Iraq during spring and summer of 2005. Al-Qaida senior official. In custody of the United States of America, as of Aug. 2014. Father’s name: Abd al-Razzaq Abd al-Baqi. Mother’s name: Nadira Ayoub Asaad. Photo available for inclusion in the INTERPOL-UN Security Council Special Notice INTERPOL-UN Security Council Special Notice:https://www.interpol.int/en/How-we-work/Notices/View-UN-Notices-Individuals</COMMENTS1>
+      <HAS_INTERPOL_LINK>YES</HAS_INTERPOL_LINK>
+      <INTERPOL_LINK>https://www.interpol.int/en/How-we-work/Notices/View-UN-Notices-Individuals#2007-25356</INTERPOL_LINK>
+      <NATIONALITY>
+        <VALUE>Iraq</VALUE>
+      </NATIONALITY>
+      <LIST_TYPE>
+        <VALUE>UN List</VALUE>
+      </LIST_TYPE>
+      <LAST_DAY_UPDATED>
+        <VALUE>2007-05-14</VALUE>
+        <VALUE>2007-07-27</VALUE>
+        <VALUE>2015-12-10</VALUE>
+        <VALUE>2020-11-24</VALUE>
+      </LAST_DAY_UPDATED>
+      <LAST_REVIEWED_ON>
+        <VALUE>2010-06-15</VALUE>
+        <VALUE>2020-11-24</VALUE>
+        <VALUE>2024-11-07</VALUE>
+      </LAST_REVIEWED_ON>
+      <INDIVIDUAL_ALIAS>
+        <QUALITY>Good</QUALITY>
+        <ALIAS_NAME>Abdal Al-Hadi Al-Iraqi</ALIAS_NAME>
+      </INDIVIDUAL_ALIAS>
+      <INDIVIDUAL_ALIAS>
+        <QUALITY>Good</QUALITY>
+        <ALIAS_NAME>Abd Al-Hadi Al-Iraqi</ALIAS_NAME>
+      </INDIVIDUAL_ALIAS>
+      <INDIVIDUAL_ALIAS>
+        <QUALITY>Low</QUALITY>
+        <ALIAS_NAME>Abu Abdallah</ALIAS_NAME>
+      </INDIVIDUAL_ALIAS>
+      <INDIVIDUAL_ALIAS>
+        <QUALITY>Good</QUALITY>
+        <ALIAS_NAME>Omar Uthman Mohammed</ALIAS_NAME>
+      </INDIVIDUAL_ALIAS>
+      <INDIVIDUAL_ALIAS>
+        <QUALITY>Good</QUALITY>
+        <ALIAS_NAME>Abdul Hadi Arif Ali</ALIAS_NAME>
+      </INDIVIDUAL_ALIAS>
+      <INDIVIDUAL_ALIAS>
+        <QUALITY>Low</QUALITY>
+        <ALIAS_NAME>Abdul Hadi al-Taweel</ALIAS_NAME>
+      </INDIVIDUAL_ALIAS>
+      <INDIVIDUAL_ALIAS>
+        <QUALITY>Low</QUALITY>
+        <ALIAS_NAME>Abd al-Hadi al-Ansari</ALIAS_NAME>
+      </INDIVIDUAL_ALIAS>
+      <INDIVIDUAL_ALIAS>
+        <QUALITY>Low</QUALITY>
+        <ALIAS_NAME>Abd al-Muhayman</ALIAS_NAME>
+      </INDIVIDUAL_ALIAS>
+      <INDIVIDUAL_ALIAS>
+        <QUALITY>Low</QUALITY>
+        <ALIAS_NAME>Abu Ayub</ALIAS_NAME>
+      </INDIVIDUAL_ALIAS>
+      <INDIVIDUAL_ADDRESS>
+        <COUNTRY/>
+      </INDIVIDUAL_ADDRESS>
+      <INDIVIDUAL_DATE_OF_BIRTH>
+        <TYPE_OF_DATE>EXACT</TYPE_OF_DATE>
+        <YEAR>1961</YEAR>
+      </INDIVIDUAL_DATE_OF_BIRTH>
+      <INDIVIDUAL_PLACE_OF_BIRTH>
+        <CITY>Mosul</CITY>
+        <COUNTRY>Iraq</COUNTRY>
+      </INDIVIDUAL_PLACE_OF_BIRTH>
+      <INDIVIDUAL_DOCUMENT>
+        <TYPE_OF_DOCUMENT>National Identification Number</TYPE_OF_DOCUMENT>
+        <TYPE_OF_DOCUMENT2>Ration Card no</TYPE_OF_DOCUMENT2>
+        <NUMBER>0094195</NUMBER>
+      </INDIVIDUAL_DOCUMENT>
+      <SORT_KEY/>
+      <SORT_KEY_LAST_MOD/>
+    </INDIVIDUAL>
+  </INDIVIDUALS>
+  <ENTITIES>
+    <ENTITY>
+      <DATAID>6908697</DATAID>
+      <VERSIONNUM>1</VERSIONNUM>
+      <FIRST_NAME>WEIHAI WORLD-SHIPPING FREIGHT</FIRST_NAME>
+      <UN_LIST_TYPE>DPRK</UN_LIST_TYPE>
+      <REFERENCE_NUMBER>KPe.074</REFERENCE_NUMBER>
+      <LISTED_ON>2018-03-30</LISTED_ON>
+      <COMMENTS1>Ship and commercial manager of the XIN GUANG HAI, a vessel that on loaded coal at Taean, DPRK, on 27 October 2017 and had an ETA of 14 November 2017 to Cam Pha, Vietnam, but it did not arrive. IMO number: 5905801.</COMMENTS1>
+      <HAS_INTERPOL_LINK>NO</HAS_INTERPOL_LINK>
+      <INTERPOL_LINK/>
+      <LIST_TYPE>
+        <VALUE>UN List</VALUE>
+      </LIST_TYPE>
+      <LAST_DAY_UPDATED>
+        <VALUE>2018-05-23</VALUE>
+        <VALUE>2022-09-14</VALUE>
+      </LAST_DAY_UPDATED>
+      <ENTITY_ALIAS>
+        <QUALITY/>
+        <ALIAS_NAME/>
+      </ENTITY_ALIAS>
+      <ENTITY_ADDRESS>
+        <STREET>419-201, Tongyi Lu, Huancui Qu, Weihai</STREET>
+        <CITY>Shandong</CITY>
+        <ZIP_CODE>264200</ZIP_CODE>
+        <COUNTRY>China</COUNTRY>
+      </ENTITY_ADDRESS>
+      <SORT_KEY/>
+      <SORT_KEY_LAST_MOD/>
+    </ENTITY>
+  </ENTITIES>
+</CONSOLIDATED_LIST>

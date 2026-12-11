@@ -1,0 +1,5 @@
+﻿来源,等级,行号,客户/对方,证件号,名单,编号,名单名称,理由,复核结论,复核人,复核日期
+客户,命中,3,金光日,PS3****0397,UN-DPRK,KPi.009,KIM KWANG-IL,证件号一致（PS3****0397）,,,
+客户,命中,7,Omar Uthman Mohammed,P00*0000,UN-Al-Qaida,QDi.012,NASHWAN ABD AL-RAZZAQ ABD AL-BAQI,姓名一致：“Omar Uthman Mohammed”≈别名“Omar Uthman Mohammed”；出生年相符（1961）,,,
+客户,疑似（出生年不符，多半可排除）,4,Paek Chang Ho,G12*4567,UN-DPRK,KPi.006,PAEK CHANG-HO,姓名一致：“Paek Chang Ho”≈名称“PAEK CHANG-HO”；出生年不符（客户 1980，名单 1964-06-18）,,,
+流水 2024-06-01,命中,2,Weihai World Shipping Freight Co Ltd,,UN-DPRK,KPe.074,WEIHAI WORLD-SHIPPING FREIGHT,姓名一致：“Weihai World Shipping Freight Co Ltd”≈名称“WEIHAI WORLD-SHIPPING FREIGHT”,,,
